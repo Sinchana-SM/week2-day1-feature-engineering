@@ -1,0 +1,15 @@
+{
+  "rows": 250,
+  "target": "final_score",
+  "categorical_encoding": {
+    "LabelEncoder": "Maps labels to integers. Useful for demonstrating label conversion; avoid using arbitrary label numbers as ordered model inputs.",
+    "OneHotEncoder": "Creates binary columns for nominal categories. Avoids implying a ranking, but can increase dimensionality.",
+    "OrdinalEncoder": "Maps ordered categories to integers. Use only when a real order exists; category order must be specified."
+  },
+  "scaling": {
+    "StandardScaler": "Centers at mean 0 and scales to standard deviation 1; sensitive to outliers.",
+    "MinMaxScaler": "Maps values to [0, 1] by default; strongly affected by outliers.",
+    "RobustScaler": "Uses median and interquartile range; more resistant to outliers."
+  },
+  "feature_selection": "SelectKBest with f_regression selected the top five predictors based on univariate linear association with the numeric target. Scores do not prove causation."
+}

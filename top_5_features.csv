@@ -1,0 +1,6 @@
+feature,f_score,p_value,why_it_matters
+study_hours,191.23491105211346,1.2595503681259438e-32,Study time can directly reflect preparation and practice.
+previous_score,41.15125984730471,7.083333345357447e-10,Prior achievement can indicate existing knowledge and learning progress.
+attendance_pct,33.81824504281565,1.856097061381635e-08,Attendance can capture consistency and exposure to instruction.
+parental_education_ordinal_encoded,25.88826655569586,7.146911787587341e-07,A proxy for educational background and available learning support.
+sleep_hours,14.63210076603802,0.0001654032309523075,"Sleep can be associated with attention, memory and learning readiness."
